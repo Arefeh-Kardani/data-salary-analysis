@@ -91,7 +91,7 @@ Key questions explored in this analysis:
     ![fig](/assets/05_salary_by_employment.png)
 -   **Remote roles remain highly competitive in salary**, reflecting the
     global shift toward distributed work.
-    ![fig](/assets/08_salary_by_presence.png)
+    ![fig](/assets/07_salary_by_presence.png)
 -   **Data Analyst, Data Scientist, and Data Engineer** are
     among the most common and highest-paying roles.
     ![fig](/assets/01_job_titles.png)
